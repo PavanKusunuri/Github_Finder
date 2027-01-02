@@ -29,6 +29,7 @@ and showcase your own work on a page that reads its skills data straight from Gi
 - [Quality](#quality)
 - [Deployment](#deployment)
 - [Troubleshooting](#troubleshooting)
+- [License](#license)
 
 ## Features
 
@@ -252,5 +253,9 @@ npm test && npm run build
 
 **Pavan Kusunuri** · [GitHub](https://github.com/PavanKusunuri) ·
 [ScaleLab](https://scalelab-chi.vercel.app) · [AlgoLab](https://algolab-mu.vercel.app)
+
+## License
+
+[MIT](LICENSE) © 2020-2027 Pavan Kusunuri
 
 <sub>This project uses the public GitHub API and is not affiliated with GitHub.</sub>
